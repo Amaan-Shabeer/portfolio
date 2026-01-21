@@ -8,7 +8,7 @@ const Footer = () => {
       <div className="container mx-auto px-4 flex flex-col md:flex-row justify-between items-center">
         {/* Logo / Name */}
         <div className="mb-4 md:mb-0">
-          <h1 className="text-2xl font-bold text-white font-[font300]">Amman Shabir</h1>
+          <h1 className="text-2xl font-bold text-white font-[font300]">Amaan Shabir</h1>
         </div>
 
         {/* Social Links */}
@@ -34,13 +34,13 @@ const Footer = () => {
         {/* Contact Info */}
         <div className="text-gray-400 text-center md:text-right">
           <p className="font-[font300]">Email: ceo@amaanshabir.info</p>
-          <p className="font-[font300]">Phone: +92 03275050250</p>
+          <p className="font-[font300]">Phone: +923275050250</p>
         </div>
       </div>
 
       {/* Bottom Copyright */}
       <div className="border-t border-gray-800 mt-6 pt-4 text-center text-gray-500 text-sm font-[font300]">
-        &copy; {new Date().getFullYear()} Faiz. All rights reserved.
+        &copy; {new Date().getFullYear()} Amaan. All rights reserved.
       </div>
     </footer>
   );

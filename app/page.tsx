@@ -31,7 +31,7 @@ const Page = () => {
         <img src={`/imagebanner-rem.png`}   className='rounded-full h-[220px] w-[200px] -top-[78px]  z-0 absolute object-cover object-top  '/>
         
         </div>
-        <span className='mt-2 flex items-start gap-x-1'><p className='text-[#e6e0ef] text-[14px] font-[font300]'>Hi i am faiz</p> <ThumbsUp className='text-yellow-400 size-4'/></span>
+        <span className='mt-2 flex items-start gap-x-1'><p className='text-[#e6e0ef] text-[14px] font-[font300]'>Hi i am Amaan</p> <ThumbsUp className='text-yellow-400 size-4'/></span>
         
           <h3 className='text-[#d5c1f6] md:text-[40px] text-[30px] mt-2 font-semibold  text-center  font-[font700] '>Digital Growth Through Web & Marketing</h3>
           <span className='flex flex-col md:flex-row md:gap-x-3'>

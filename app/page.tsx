@@ -19,7 +19,7 @@ const Page = () => {
               
             }
           }, [videoRef]);
-  window.scrollBy()
+  // window.scrollBy()
 
   return (
     <div className=' flex flex-col 2xl:items-center' id='home'>
